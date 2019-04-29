@@ -1,5 +1,5 @@
 # gearNet Xrd: Bounties
-Insert description here, yay bounties! (Soon™)
+The Bounty system in gearNet is loosely inspired by the [Premier Boxing Organisation's governing rules](https://premierboxingorganisation.com/the-rules). Guilty Gear Xrd player lobby data is scanned from local memory and aggregated with lobby data from other players in the same lobby. This data is then used to solve for certain events and states to determine the resulting changes to Bounty scores and any other values not sourced directly from Guilty Gear Xrd's local memory state.
 
 ### Scoring Bounty
 Winning player takes half of their opponent's Bounty. (Soon™)
