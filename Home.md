@@ -7,19 +7,22 @@ An open source fan-project for tracking, persisting, and visualizing netplay mat
 **Contributors:** [Labryz](https://github.com/Labreezy/), [Lost Illusion](https://github.com/depressingillusion/)
 
 ### Contribute: 
-If you would like to contribute features or fixes, feel free to open a Pull Request for review. For any questions about contributing to gearNet, you may contact [aze](https://github.com/azeDevs/) through [Twitter](https://twitter.com/azeDevs), [Twitch](www.twitch.tv/azedevs), or [YouTube](https://www.youtube.com/c/azeDevs)
+If you would like to contribute features or fixes, feel free to open a Pull Request for code review. If you have any questions about contributing to gearNet, you may contact [aze](https://github.com/azeDevs/) through [Twitter](https://twitter.com/azeDevs), [Twitch](www.twitch.tv/azedevs), or [YouTube](https://www.youtube.com/c/azeDevs)
 
 ### Included Features: 
-- Scoring all visible match interactions through a competitive Bounty Hunting system.
-- Get *"rewarded"* for your win streaks in the form of bonus `W$` added to your bounty. 
 - Earn `Risk Rating`, an arbitrary letter rating system to gauge your short-term strength.
-- Plot statistical data to graphs for visualizing your match trends.
+- Scoring all visible match interactions through a competitive Bounty Hunting system.
+- Get *"rewarded"* for your win streaks in the form of bonus `W$` bounty. 
 
 ### Upcoming Features: 
 - Plot statistical data to graphs for visualizing your match trends.
+- Twitch bot support for Salty Bet style bounty interactions.
 - Persistent player data shared across all gearNet clients.
-- Twitch bot support for interacting via [azeDevs' Twitch](www.twitch.tv/azedevs).
+- Tension pulse and stun level viewer.
+- Global matchup statistics viewer.
 
 ### Planned Features:
-- Hitbox viewer mode toggle.
-- Character info and frame-data viewer.
+- Character info and frame-data reference.
+- Inferred player connection quality.
+- Hitbox viewer overlay toggle.
+- Global online chat feed.
