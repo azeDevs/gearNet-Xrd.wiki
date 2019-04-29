@@ -3,7 +3,7 @@
 An open source fan-project for tracking, persisting, and visualizing netplay match statistics for the PC 2D fighting game Guilty Gear Xrd REV2. In an effort to better understand where the work is needed to improve, use gearNet to automatically record your unique win ratio records for all character matchups.
 
 **Maintainer:** [aze](https://github.com/azeDevs/)  
-**Contributors:** [Labryz](https://github.com/Labreezy/), [Lost Illusion](https://github.com/depressingillusion/), [starmitoX2](https://github.com/nataliebtee)
+**Contributors:** [Labryz](https://github.com/Labreezy/), [Lost Illusion](https://github.com/depressingillusion/)
 
 ### Contribute: 
 If you would like to contribute features or fixes, feel free to open a Pull Request for review. For any questions about contributing to gearNet, you may contact [aze](https://github.com/azeDevs/) through [Twitter](https://twitter.com/azeDevs), [Twitch](www.twitch.tv/azedevs), and/or [YouTube](https://www.youtube.com/c/azeDevs)
