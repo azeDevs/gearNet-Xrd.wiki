@@ -15,7 +15,11 @@ If you would like to contribute features or fixes, feel free to open a Pull Requ
 - Earn `Risk Rating`, an arbitrary letter rating system to gauge your short-term strength.
 - Plot statistical data to graphs for visualizing your match trends.
 
-### Planned Features: 
+### Upcoming Features: 
 - Plot statistical data to graphs for visualizing your match trends.
 - Persistent player data shared across all gearNet clients.
 - Twitch bot support for interacting via [azeDevs' Twitch](www.twitch.tv/azedevs).
+
+### Planned Features:
+- Hitbox viewer mode toggle.
+- Character info and frame-data viewer.
