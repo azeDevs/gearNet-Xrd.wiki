@@ -6,7 +6,7 @@ An open source fan-project for tracking, persisting, and visualizing netplay mat
 **Contributors:** [Labryz](https://github.com/Labreezy/), [Lost Illusion](https://github.com/depressingillusion/)
 
 ### Contribute: 
-If you would like to contribute features or fixes, feel free to open a Pull Request for review. For any questions about contributing to gearNet, you may contact [aze](https://github.com/azeDevs/) through [Twitter](https://twitter.com/azeDevs), [Twitch](www.twitch.tv/azedevs), and/or [YouTube](https://www.youtube.com/c/azeDevs)
+If you would like to contribute features or fixes, feel free to open a Pull Request for review. For any questions about contributing to gearNet, you may contact [aze](https://github.com/azeDevs/) through [Twitter](https://twitter.com/azeDevs), [Twitch](www.twitch.tv/azedevs), or [YouTube](https://www.youtube.com/c/azeDevs)
 
 ### Included Features: 
 - Scoring all visible match interactions through a competitive Bounty Hunting system.
