@@ -1,4 +1,4 @@
-## gearNet Xrd: Bounties
+# gearNet Xrd: Bounties
 Soon™
 
 ### Scoring Bounty
