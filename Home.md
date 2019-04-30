@@ -1,4 +1,4 @@
-# gearNet Xrd - Home
+# *GearNet - Home*
 ![gearNet](https://www.azedevs.com/images/github/bn_justice.png)
 ### ⚙️ *Player stat tracking network for Guilty Gear Xrd REV2*
 
