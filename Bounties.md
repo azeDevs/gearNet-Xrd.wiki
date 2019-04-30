@@ -10,7 +10,7 @@ Every win will increase a player's `Chains` counter by `+1`, and reduce it by `-
 Events in ***GearNet*** are almost entirely driven by matches being completed. All data is processed, refreshed in the UI, and everyone's `Standby` is reduced by `-1`. If `Standby == 0`, then that player's `Chains` are reduced by `-1` and that player's `Standby` is set equal to the current count of players with `Standby`. If a player's `Chains == 0` and their `Standby == 0`, then they are labeled as `Idle`. In order for a player to avoid losing their `Chains` bonus, they need to complete a match to reset their `Standby` back to the current active player count.
 
 ### 🈴 Risk Rating
-A letter rating system used to roughly gauge any fighter's short-term strength. It fluctuates heavily with any changes to a fighter's `Chains`, but is partially based on a player's win/loss ratio for the past 100 fights. This prevents a devaluation of each match and creates a more immediate and relatively accurate representation of how well that fighter has been doing.  
+A letter rating system used to roughly gauge any fighter's short-term strength. It fluctuates heavily with any changes to a fighter's `Chains`, but is partially based on a player's win/loss ratio for the past `100` fights. This prevents a devaluation of each match and creates a more immediate and relatively accurate representation of how well that fighter has been doing.  
   
 **Risk Rating: D**  
 [insert description]  
