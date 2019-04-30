@@ -7,19 +7,19 @@ An open source fan-project for tracking, persisting, and visualizing netplay mat
 ***Maintainer:** [aze](https://github.com/azeDevs/)*  
 ***Contributors:** [Labryz](https://github.com/Labreezy/), [Lost Illusion](https://github.com/depressingillusion/)*
 
-### 🕹️ *Included Features*
+### 🕹️ Features Completed
 - Earn `Risk Rating`, an arbitrary letter rating system to gauge your short-term strength.
 - Scoring all visible match interactions through a competitive Bounty Hunting system.
 - Get *"rewarded"* for your win streaks in the form of bonus `W$` bounty. 
 
-### 🖥️ *Upcoming Features*
+### 🖥️ Features In-Development
 - Plot statistical data to graphs for visualizing your match trends.
 - Twitch bot support for Salty Bet style bounty interactions.
 - Persistent player data shared across all gearNet clients.
 - Tension pulse and stun level viewer.
 - Global matchup statistics viewer.
 
-### 📝 Planned Features
+### 📝 Features Planned
 - Character info and frame-data reference.
 - Inferred player connection quality.
 - Hitbox viewer overlay toggle.
