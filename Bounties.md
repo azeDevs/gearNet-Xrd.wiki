@@ -1,5 +1,5 @@
 # *GearNet: Bounty Ranking System*
-The bounty ranking system in ***GearNet*** is loosely inspired by **Premier Boxing Organisation**'s [ranking rules](https://premierboxingorganisation.com/about-us). Instead of ranking fighters by wins exclusively, which incentivized fodder fights to pad win ratios, PBO's rules promote fighters to seek more meaningful fights by motivating them to challenge at or above their own skill level.
+The bounty ranking system in ***GearNet*** is loosely inspired by the fighter ranking from [Premier Boxing Organisation](https://premierboxingorganisation.com/about-us). Instead of ranking fighters by wins exclusively, which incentivized fodder fights to pad win ratios, PBO's rules promote fighters to seek more meaningful fights by motivating them to challenge at or above their own skill level.
 
 ***GearNet*** works by scanning **Guilty Gear Xrd**'s player lobby data from local memory, and then aggregates that with data from other players in the same lobby. The cumulative data is then used to solve for certain events and states, determining any change to bounty scores, and any other variables not sourced directly from **Guilty Gear Xrd**'s memory state.
 
